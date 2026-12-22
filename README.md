@@ -100,5 +100,3 @@ The data model connects operational facts with descriptive dimensions to support
 
 ## Conclusion
 This project demonstrates the application of data analytics and business intelligence tools to analyze supply chain operations. By combining SQL-based data analysis with interactive dashboards in Power BI and Tableau, the project provides a structured approach to monitoring business performance across revenue, profitability, inventory, suppliers, and delivery operations.
-- [LinkedIn](http://www.linkedin.com/in/asgar-naqvi-726a7b408)
-- [GitHub](https://github.com/Asgar-2004)
